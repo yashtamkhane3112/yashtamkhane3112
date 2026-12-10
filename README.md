@@ -2,10 +2,9 @@
 
 I'm a Computer Engineering graduate and full-stack developer building practical web applications with Python, Django, React, and TypeScript.
 
-## Featured projects
+## Featured project
 
 - **[SiteGuard](https://github.com/yashtamkhane3112/SiteGuard)** — A Django-based website monitoring platform with uptime checks, incident tracking, alerts, and AI-assisted troubleshooting.
-- **[HRMS Practice Project](https://github.com/yashtamkhane3112/hrms-practice-project)** — A React and TypeScript HRMS with employee, attendance, and leave workflows, backed by an Express API and role-based permissions.
 
 ## Project screenshots
 
@@ -16,22 +15,15 @@ I'm a Computer Engineering graduate and full-stack developer building practical 
   <a href="https://github.com/yashtamkhane3112/SiteGuard"><img src="./assets/siteguard-error-analyzer.jpg" alt="SiteGuard error analyzer" width="48%"></a>
 </p>
 
-### HRMS
-
-<p>
-  <a href="https://github.com/yashtamkhane3112/hrms-practice-project"><img src="./assets/hrms-dashboard.png" alt="HRMS dashboard" width="48%"></a>
-  <a href="https://github.com/yashtamkhane3112/hrms-practice-project"><img src="./assets/hrms-permissions.png" alt="HRMS role permissions" width="48%"></a>
-</p>
-
 ## Technologies I'm working with
 
-Python · Django · JavaScript · TypeScript · React · Node.js · Express · PostgreSQL
+Python · Django · PostgreSQL · JavaScript · Bootstrap · Render · Neon · Cloudinary · Gemini AI
 
 ## What I'm learning
 
-- Designing reliable APIs and role-based access control
-- Writing useful tests and improving deployment workflows
-- Building clear, accessible interfaces for real-world workflows
+- Website monitoring and incident response
+- Secure deployment and production operations
+- Building useful diagnostics and operational reports
 
 ## Contact
 
