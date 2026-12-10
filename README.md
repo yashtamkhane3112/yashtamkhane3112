@@ -1,6 +1,6 @@
 # Hi, I'm Yash Tamkhane 👋
 
-I'm a student developer building practical web applications and learning full-stack development, backend engineering, and application security.
+I'm a Computer Engineering graduate and full-stack developer building practical web applications with Python, Django, React, and TypeScript.
 
 ## Featured projects
 
@@ -37,3 +37,4 @@ Python · Django · JavaScript · TypeScript · React · Node.js · Express · P
 
 - Email: [yashtamkhane18@gmail.com](mailto:yashtamkhane18@gmail.com)
 - GitHub: [@yashtamkhane3112](https://github.com/yashtamkhane3112)
+- LinkedIn: [Yash Tamkhane](https://www.linkedin.com/in/yashtamkhane)
